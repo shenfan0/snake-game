@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="header">
+            <h1>🐍 贪吃蛇</h1>
+        </header>
+
+        <div class="score-board">
+            <div class="score-item">
+                <span class="score-label">当前分数</span>
+                <span class="score-value" id="currentScore">0</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">最高分</span>
+                <span class="score-value" id="highScore">0</span>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="overlay" id="overlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">准备好了吗？</h2>
+                    <p id="overlayMessage">使用方向键或 WASD 控制蛇的移动</p>
+                    <button class="btn-primary" id="startBtn">开始游戏</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-hint">
+            <p>使用 <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> 或 <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> 控制方向</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
